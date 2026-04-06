@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Prevent scaling and pull-to-refresh on mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Protect your mind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- The Main Game Canvas -->
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- Score Display -->
+        <div id="ui-layer">
+            <div id="scoreDisplay">0</div>
+        </div>
+
+        <!-- Game Over UI -->
+        <div id="gameOverScreen" class="hidden">
+            <h1 class="logo">Protect your mind</h1>
+            <p>Score: <span id="finalScore">0</span></p>
+            
+            <div id="nameInputContainer">
+                <input type="text" id="playerName" placeholder="Enter your name" maxlength="15">
+                <button id="saveBtn">Save & View Card</button>
+            </div>
+
+            <!-- Shareable Card Container (rendered dynamically) -->
+            <div id="cardContainer" class="hidden">
+                <img id="screenshotImage" src="" alt="Game Score Screenshot">
+                <div class="actions">
+                    <a id="downloadBtn" href="#" download="score.png">Download Screenshot</a>
+                    <button id="restartBtn">Play Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
