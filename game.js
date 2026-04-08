@@ -349,6 +349,11 @@ function gameLoop(timestamp) {
 }
 
 function pointerMove(e) {
+    if (e.target.tagName === 'INPUT') return;
+    
+    // Only prevent default if we're not interacting with UI elements
+    if (gameOver && e.target !== canvas) return;
+
     e.preventDefault();
     if(e.touches) {
         currentPointer.x = e.touches[0].clientX;

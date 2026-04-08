@@ -11,6 +11,11 @@
     -webkit-tap-highlight-color: transparent;
 }
 
+input, textarea {
+    user-select: text;
+    -webkit-user-select: text;
+}
+
 body {
     background: #f0f4f8;
     height: 100vh;
